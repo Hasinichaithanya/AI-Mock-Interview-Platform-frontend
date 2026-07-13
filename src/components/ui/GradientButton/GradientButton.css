@@ -1,0 +1,18 @@
+.gradient-button.ant-btn-primary {
+  height: auto;
+  min-height: 48px;
+  border: none;
+  border-radius: 10px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #2563eb 0%, #4f46e5 48%, #8b5cf6 100%);
+  box-shadow: 0 10px 24px rgba(79, 70, 229, 0.28);
+}
+
+.gradient-button.ant-btn-primary:not(:disabled):hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #4338ca 48%, #7c3aed 100%);
+  box-shadow: 0 12px 28px rgba(79, 70, 229, 0.34);
+}
+
+.gradient-button.ant-btn-primary:not(:disabled):active {
+  background: linear-gradient(135deg, #1e40af 0%, #3730a3 48%, #6d28d9 100%);
+}

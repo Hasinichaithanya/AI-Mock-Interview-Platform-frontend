@@ -1,0 +1,20 @@
+<svg width="360" height="260" viewBox="0 0 360 260" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="No interview history">
+  <defs>
+    <linearGradient id="g" x1="60" y1="26" x2="300" y2="226">
+      <stop stop-color="#DBEAFE"/>
+      <stop offset="1" stop-color="#EDE9FE"/>
+    </linearGradient>
+    <linearGradient id="p" x1="98" y1="60" x2="262" y2="214">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="260" rx="32" fill="#F8FAFC"/>
+  <circle cx="180" cy="124" r="94" fill="url(#g)"/>
+  <rect x="102" y="72" width="156" height="132" rx="24" fill="white" stroke="#CBD5E1"/>
+  <circle cx="180" cy="134" r="44" fill="#EEF2FF"/>
+  <path d="M180 104v32l24 14" stroke="url(#p)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M130 94h100M130 184h100" stroke="#E2E8F0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M295 58C298 70 305 77 317 80C305 83 298 90 295 102C292 90 285 83 273 80C285 77 292 70 295 58Z" fill="#A5B4FC"/>
+  <path d="M70 174C73 186 80 193 92 196C80 199 73 206 70 218C67 206 60 199 48 196C60 193 67 186 70 174Z" fill="#93C5FD"/>
+</svg>

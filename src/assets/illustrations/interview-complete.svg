@@ -1,0 +1,20 @@
+<svg width="420" height="280" viewBox="0 0 420 280" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interview complete illustration">
+  <defs>
+    <linearGradient id="bg" x1="44" y1="26" x2="376" y2="256">
+      <stop stop-color="#ECFDF5"/>
+      <stop offset="0.5" stop-color="#EFF6FF"/>
+      <stop offset="1" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <linearGradient id="p" x1="122" y1="72" x2="300" y2="224">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+  </defs>
+  <rect width="420" height="280" rx="34" fill="#F8FAFC"/>
+  <circle cx="210" cy="140" r="112" fill="url(#bg)"/>
+  <circle cx="210" cy="132" r="78" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <path d="M176 134L202 160L248 106" stroke="#10B981" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="130" y="218" width="160" height="18" rx="9" fill="url(#p)" opacity="0.88"/>
+  <path d="M325 50C328 62 335 69 347 72C335 75 328 82 325 94C322 82 315 75 303 72C315 69 322 62 325 50Z" fill="#A5B4FC"/>
+  <path d="M89 72C92 84 99 91 111 94C99 97 92 104 89 116C86 104 79 97 67 94C79 91 86 84 89 72Z" fill="#93C5FD"/>
+</svg>

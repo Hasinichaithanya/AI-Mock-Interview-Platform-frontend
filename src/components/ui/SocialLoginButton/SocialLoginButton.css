@@ -1,0 +1,24 @@
+.social-login-button {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  border-radius: 10px !important;
+  border-color: #e2e8f0 !important;
+  color: #0f172a !important;
+  font-weight: 600;
+  background: #fff !important;
+  box-shadow: none;
+}
+
+.social-login-button:hover {
+  border-color: #c7d2fe !important;
+  color: #0f172a !important;
+  background: #f8fafc !important;
+}
+
+.social-login-button__icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}

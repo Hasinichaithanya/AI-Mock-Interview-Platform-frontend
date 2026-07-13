@@ -1,0 +1,14 @@
+.brand-logo {
+  display: block;
+  height: auto;
+  user-select: none;
+}
+
+.brand-logo--full {
+  width: 180px;
+  max-width: 100%;
+}
+
+.brand-logo--symbol {
+  width: 40px;
+}

@@ -1,0 +1,25 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI robot mascot">
+  <defs>
+    <linearGradient id="body" x1="40" y1="20" x2="120" y2="140">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E0E7FF"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <filter id="s"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#4F46E5" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="160" height="160" rx="40" fill="#EEF2FF"/>
+  <g filter="url(#s)">
+    <rect x="42" y="45" width="76" height="54" rx="24" fill="url(#body)" stroke="#CBD5E1"/>
+    <rect x="54" y="58" width="52" height="28" rx="14" fill="#0F172A"/>
+    <circle cx="69" cy="72" r="5" fill="#38BDF8"/>
+    <circle cx="91" cy="72" r="5" fill="#38BDF8"/>
+    <path d="M74 82C78 85 83 85 87 82" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+    <rect x="75" y="27" width="10" height="16" rx="5" fill="#CBD5E1"/>
+    <circle cx="80" cy="24" r="5" fill="#A5B4FC"/>
+    <path d="M56 102C62 92 71 88 80 88C89 88 98 92 104 102L110 124C112 132 106 140 98 140H62C54 140 48 132 50 124L56 102Z" fill="url(#body)" stroke="#CBD5E1"/>
+    <path d="M80 104C82 112 87 117 95 119C87 121 82 126 80 134C78 126 73 121 65 119C73 117 78 112 80 104Z" fill="url(#accent)"/>
+  </g>
+</svg>

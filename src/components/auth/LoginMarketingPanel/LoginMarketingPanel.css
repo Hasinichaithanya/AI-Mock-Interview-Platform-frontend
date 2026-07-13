@@ -1,0 +1,110 @@
+.login-marketing-panel {
+  position: relative;
+  width: 100%;
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.login-marketing-panel__bg {
+  position: absolute;
+  inset: -10% -15%;
+  width: 130%;
+  height: 120%;
+  object-fit: cover;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.login-marketing-panel__content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.login-marketing-panel__header {
+  text-align: center;
+}
+
+.login-marketing-panel__title {
+  margin: 0 0 10px;
+  font-size: clamp(22px, 2.4vw, 28px);
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+}
+
+.login-marketing-panel__subtitle {
+  margin: 0 auto;
+  max-width: 420px;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #64748b;
+}
+
+.login-marketing-panel__hero {
+  display: flex;
+  justify-content: center;
+}
+
+.login-marketing-panel__hero-image {
+  width: min(100%, 520px);
+  height: auto;
+  display: block;
+}
+
+.login-marketing-panel__features {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.login-marketing-panel__trusted {
+  text-align: center;
+}
+
+.login-marketing-panel__trusted-label {
+  margin: 0 0 14px;
+  font-size: 12px;
+  color: #94a3b8;
+  letter-spacing: 0.02em;
+}
+
+.login-marketing-panel__company-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 18px 28px;
+}
+
+.login-marketing-panel__company {
+  font-size: 14px;
+  font-weight: 600;
+  color: #cbd5e1;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 1024px) {
+  .login-marketing-panel__features {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-marketing-panel__features {
+    grid-template-columns: 1fr;
+  }
+
+  .login-marketing-panel__company-list {
+    gap: 12px 20px;
+  }
+
+  .login-marketing-panel__company {
+    font-size: 13px;
+  }
+}

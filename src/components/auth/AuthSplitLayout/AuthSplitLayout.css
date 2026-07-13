@@ -1,0 +1,48 @@
+.auth-split-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  min-height: 100svh;
+  width: 100%;
+  background: #fff;
+}
+
+.auth-split-layout__form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px clamp(24px, 5vw, 72px);
+  background: #fff;
+}
+
+.auth-split-layout__marketing {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px clamp(24px, 4vw, 56px);
+  background: #f8fafc;
+}
+
+@media (max-width: 1024px) {
+  .auth-split-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .auth-split-layout__form {
+    order: 1;
+    padding-block: 40px 32px;
+  }
+
+  .auth-split-layout__marketing {
+    order: 2;
+    padding-block: 32px 48px;
+  }
+}
+
+@media (max-width: 640px) {
+  .auth-split-layout__form,
+  .auth-split-layout__marketing {
+    padding-inline: 20px;
+  }
+}
